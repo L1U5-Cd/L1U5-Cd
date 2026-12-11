@@ -46,13 +46,14 @@
   </a>
 </div>
 
+<br/><br/>
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://demolab.com" height="150" alt="streak graph" />
-  <img src="https://vercel.app" height="150" alt="trophy graph" />
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=L1U5-Cd&locale=es&theme=synthwave&hide_border=true" height="150" alt="streak graph" />
+  <br/><br/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=L1U5-Cd&layout=compact&theme=synthwave&hide_border=true" height="150" alt="trophy graph" />
 </div>
-
 
 ###
 

@@ -15,10 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Generate trophy SVG
-        uses: Erik-Donath/github-profile-trophy@main
+        uses: Erik-Donath/github-profile-trophy@feature/generate-svg
         with:
           username: ${{ github.repository_owner }}
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           theme: tokyonight
           column: -1
           row: 1
@@ -26,7 +26,7 @@ jobs:
           margin-h: 8
           no-bg: true
           no-frame: true
-          out: dist/trophy.svg
+          output_path: dist/trophy.svg
 
       - name: Push trophy SVG to trophy-output branch
         uses: peaceiris/actions-gh-pages@v4

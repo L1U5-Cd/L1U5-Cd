@@ -50,7 +50,8 @@
 
 <div data-importer="stats" align="center">
   <img src="https://streak-stats.demolab.com?user=L1U5-Cd&locale=es&mode=weekly&theme=synthwave&hide_border=true&border_radius=5&date_format=M%20j%5B,%20Y%5D&order=3" height="150" alt="streak graph"  />
-  <img src="https://raw.githubusercontent.com/L1U5-Cd/L1U5-Cd/trophy-output/trophy.svg?theme=tokyonight&column=-1&row=1&margin-w=8&margin-h=8&no-bg=true&no-frame=true&order=4" height="150" alt="trophy graph"  />
+  <img src="https://raw.githubusercontent.com/L1U5-Cd/L1U5-Cd/trophy-output/trophy.svg?theme=tokyonight&column=-1&row=1&margin-w=8&margin-h=8&no-bg=true&no-frame=true&order=4" height="150" <img src="https://vercel.app" height="150" alt="trophy graph" />
+  />
 </div>
 
 ###
